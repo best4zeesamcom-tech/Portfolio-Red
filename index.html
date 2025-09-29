@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Website</title>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+ <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="main-header">
+    <nav>
+      <ul>
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="contact">
+      <i class="fas fa-phone"></i>
+      <span>Call For Business</span>
+      <span>+12 345 678 921</span>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text animate">
+      <h3>Hello, I am</h3>
+      <h1><span>John Smith</span></h1>
+      <h3>I am a Professional Graphic Designer</h3>
+      <p>Welcome to my portfolio, a curated collection of my professional journey <br> and creative endeavors.</p>
+      <div class="hero-buttons">
+        <a href="#" class="btn1">Read More</a>
+        <a href="#" class="btn2">Learn More</a>
+      </div>
+    </div>
+    <div class="hero-image animate">
+      <img src="./assets/main.png" alt="Profile Image">
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="about-image">
+      <img src="./assets/about.png" alt="About Image">
+      <div class="circle large"></div>
+      <div class="circle small"></div>
+      <div class="circle tiny"></div>
+    </div>
+    <div class="about-text">
+      <h3>About Us</h3>
+      <h1>Personal Information</h1>
+      <p>My portfolio is a curation of my creative journey. I invite you to explore my work and discover the unique perspectives and solutions I bring to the table. Let’s collaborate and bring your vision to life!</p>
+      <div class="biodata">
+        <p><strong>Name:</strong> Carlos John Smith</p>
+        <p><strong>Birth:</strong> 14 December 1996</p>
+        <p><strong>Address:</strong> 123 Oak Avenue, New York City, New York 10001, United States.</p>
+        <p><strong>Email:</strong> hello.johnsmith@example.com</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <h3>What I Do</h3>
+    <h1>My Services</h1>
+    <div class="service-boxes">
+      <div class="service-box">
+        <i class="fas fa-paint-brush"></i>
+        <h2>Graphic Design</h2>
+        <p>Creative and modern designs tailored to your business needs, ensuring strong visual identity.</p>
+      </div>
+      <div class="service-box">
+        <i class="fas fa-code"></i>
+        <h2>Web Development</h2>
+        <p>Responsive and user-friendly websites built with the latest technologies and clean code.</p>
+      </div>
+      <div class="service-box">
+        <i class="fas fa-bullhorn"></i>
+        <h2>Digital Marketing</h2>
+        <p>Effective strategies to boost your brand presence and reach a wider audience online.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="portfolio" id="portfolio">
+    <h3>My Work</h3>
+    <h1>Portfolio</h1>
+    <div class="portfolio-grid">
+      <div class="portfolio-item">
+        <img src="./assets/1.avif" alt="Project 1">
+        <div class="portfolio-overlay">
+          <a href="#">View Project</a>
+        </div>
+      </div>
+      <div class="portfolio-item">
+        <img src="./assets/2.avif" alt="Project 2">
+        <div class="portfolio-overlay">
+          <a href="#">View Project</a>
+        </div>
+      </div>
+      <div class="portfolio-item">
+        <img src="./assets/1.avif" alt="Project 3">
+        <div class="portfolio-overlay">
+          <a href="#">View Project</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section" id="contact">
+    <h3>Get In Touch</h3>
+    <h1>Contact Me</h1>
+    <div class="contact-container">
+      <div class="contact-info">
+        <p>Have a project in mind or want to discuss potential collaboration? Feel free to reach out using the contact form or through any of the channels listed below. I'm always excited to take on new challenges and bring creative ideas to life.</p>
+        
+        <div class="contact-details">
+          <div class="contact-detail">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <span>Location</span>
+              <span>123 Oak Avenue, New York City, USA</span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <span>Email</span>
+              <span>hello.johnsmith@example.com</span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <i class="fas fa-phone"></i>
+            <div>
+              <span>Phone</span>
+              <span>+12 345 678 921</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-behance"></i></a>
+        </div>
+      </div>
+      
+      <div class="contact-form">
+        <form>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <p>&copy; 2025 John Smith. All Rights Reserved.</p>
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a> |
+      <a href="#">Terms & Conditions</a>
+    </div>
+    <p>Designed with Hard Work by John Smith</p>
+  </footer>
+
+ <script src="./script.js"></script>
+</body>
+</html>
